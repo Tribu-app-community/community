@@ -6,9 +6,9 @@
 
 ---
 
-## 💬 Forum
+## 💬 Forum (compte GitHub requis)
 
-Ce repo est l'espace communautaire de Tribu. Venez poser vos questions, partager vos idées et reporter des bugs.
+Ce repo est l'espace communautaire de Tribu. Venez poser vos questions, partager vos idées et suggérer des features.
 
 **→ [Accéder aux Discussions](https://github.com/Tribu-app-community/community/discussions)**
 
@@ -23,9 +23,11 @@ Ce repo est l'espace communautaire de Tribu. Venez poser vos questions, partager
 
 ---
 
-## 🐛 Bugs
+## 📧 Contact & bugs
 
-Vous avez trouvé un bug ? **[Ouvrez une Issue](https://github.com/Tribu-app-community/community/issues/new)**
+Pas de compte GitHub ? Écrivez-nous directement :
+
+**[contact.tribu.app.2026@gmail.com](mailto:contact.tribu.app.2026@gmail.com)**
 
 ---
 
